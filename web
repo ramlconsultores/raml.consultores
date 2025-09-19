@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Personal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #374151;
+            scroll-behavior: smooth;
+        }
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border: 4px solid white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Navegación -->
+    <nav class="bg-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <a href="#" class="text-xl font-bold text-gray-800">Tu Nombre</a>
+                <div class="flex space-x-4 md:space-x-8">
+                    <a href="#acerca-de-mi" class="text-gray-600 hover:text-gray-900 transition-colors">Acerca de Mí</a>
+                    <a href="#portafolio" class="text-gray-600 hover:text-gray-900 transition-colors">Portafolio</a>
+                    <a href="#blog" class="text-gray-600 hover:text-gray-900 transition-colors">Blog</a>
+                    <a href="#recursos" class="text-gray-600 hover:text-gray-900 transition-colors">Recursos</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+
+        <!-- Sección: Acerca de Mí -->
+        <section id="acerca-de-mi" class="bg-white p-8 md:p-12 rounded-2xl shadow-xl mb-12 text-center">
+            <div class="flex flex-col items-center">
+                <img src="https://placehold.co/150x150/e5e7eb/4b5563?text=Tu+Foto" alt="Foto de perfil" class="profile-pic rounded-full mb-6">
+                <h1 class="text-3xl md:text-4xl font-bold text-gray-800 mb-2">Tu Nombre</h1>
+                <p class="text-lg text-gray-600 font-medium">Desarrollador Web | Diseñador Gráfico | Tu Rol</p>
+                <p class="text-gray-600 leading-relaxed mt-4 max-w-2xl">
+                    ¡Hola! Soy un apasionado del desarrollo y el diseño. Me encanta crear cosas nuevas y aprender constantemente. En mi tiempo libre, disfruto explorando nuevas tecnologías, trabajando en proyectos personales y compartiendo lo que aprendo.
+                </p>
+                <div class="mt-8 flex justify-center space-x-4 flex-wrap">
+                    <a href="#" class="bg-blue-600 text-white py-2 px-4 rounded-full hover:bg-blue-700 transition-colors shadow-md">LinkedIn</a>
+                    <a href="#" class="bg-gray-800 text-white py-2 px-4 rounded-full hover:bg-gray-900 transition-colors shadow-md mt-2 md:mt-0">GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Portafolio -->
+        <section id="portafolio" class="bg-white p-8 md:p-12 rounded-2xl shadow-xl mb-12">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-800 text-center mb-8">Portafolio</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Ejemplo de Proyecto 1 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow">
+                    <img src="https://placehold.co/600x400/cbd5e1/4b5563?text=Proyecto+1" alt="Proyecto 1" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Sitio Web de E-commerce</h3>
+                    <p class="text-gray-600 text-sm mt-1">Un proyecto de tienda en línea desarrollado con React y Node.js.</p>
+                </div>
+                <!-- Ejemplo de Proyecto 2 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow">
+                    <img src="https://placehold.co/600x400/cbd5e1/4b5563?text=Proyecto+2" alt="Proyecto 2" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Aplicación de Tareas</h3>
+                    <p class="text-gray-600 text-sm mt-1">Una aplicación móvil para organizar tareas diarias, construida con Flutter.</p>
+                </div>
+                <!-- Ejemplo de Proyecto 3 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow">
+                    <img src="https://placehold.co/600x400/cbd5e1/4b5563?text=Proyecto+3" alt="Proyecto 3" class="rounded-lg mb-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Juego Web 2D</h3>
+                    <p class="text-gray-600 text-sm mt-1">Un juego simple desarrollado con JavaScript y HTML Canvas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Blog -->
+        <section id="blog" class="bg-white p-8 md:p-12 rounded-2xl shadow-xl mb-12">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-800 text-center mb-8">Blog</h2>
+            <div class="space-y-6">
+                <!-- Ejemplo de Artículo 1 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm">
+                    <h3 class="text-lg font-semibold text-gray-800">Mi viaje para aprender Tailwind CSS</h3>
+                    <p class="text-gray-600 mt-1 text-sm">Un vistazo a mi experiencia personal aprendiendo sobre este popular framework de CSS y por qué lo recomiendo.</p>
+                    <a href="#" class="text-blue-600 hover:underline mt-2 inline-block text-sm">Leer más</a>
+                </div>
+                <!-- Ejemplo de Artículo 2 -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-sm">
+                    <h3 class="text-lg font-semibold text-gray-800">Automatiza tus tareas con Python</h3>
+                    <p class="text-gray-600 mt-1 text-sm">Consejos y scripts útiles para usar Python en la automatización de tareas repetitivas.</p>
+                    <a href="#" class="text-blue-600 hover:underline mt-2 inline-block text-sm">Leer más</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Recursos Compartidos -->
+        <section id="recursos" class="bg-white p-8 md:p-12 rounded-2xl shadow-xl mb-12">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-800 text-center mb-8">Recursos Compartidos</h2>
+            <ul class="list-disc list-inside space-y-2 text-gray-600 max-w-prose mx-auto">
+                <li><a href="https://tailwindcss.com/" class="text-blue-600 hover:underline">Tailwind CSS</a> - Un framework para un diseño rápido.</li>
+                <li><a href="https://unsplash.com/" class="text-blue-600 hover:underline">Unsplash</a> - Fotos de alta calidad, gratis.</li>
+                <li><a href="https://github.com/" class="text-blue-600 hover:underline">GitHub</a> - El hogar de tus proyectos.</li>
+                <li><a href="https://www.freecodecamp.org/" class="text-blue-600 hover:underline">FreeCodeCamp</a> - Aprende a programar gratis.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-gray-800 text-white text-center py-4">
+        <p>&copy; 2024 Tu Nombre. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
